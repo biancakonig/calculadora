@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calculadora</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <h1 class="display-2">Calculadora</h1>
+    </header>
+    <div class="d-flex align-items-center justify-content-center">
+      <div class="container tamanho">
+        <div class="row">
+          <div class="col-12"><input id="visor" /></div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="numero"
+              onclick="adcnum(7)"
+              class="btn btn-secondary lead botoes"
+            >
+              7
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="numero"
+              onclick="adcnum(8)"
+              class="btn btn-secondary lead botoes"
+            >
+              8
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="numero"
+              onclick="adcnum(9)"
+              class="btn btn-secondary lead botoes"
+            >
+              9
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="operacao"
+              onclick="adcoperacao(1)"
+              class="btn btn-warning lead botoes"
+            >
+              /
+            </button>
+          </div>
+
+          <div class="col-3">
+            <button
+              type="button"
+              id="numero"
+              onclick="adcnum(6)"
+              class="btn btn-secondary lead botoes"
+            >
+              6
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="numero"
+              onclick="adcnum(5)"
+              class="btn btn-secondary lead botoes"
+            >
+              5
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="numero"
+              onclick="adcnum(4)"
+              class="btn btn-secondary lead botoes"
+            >
+              4
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="operacao"
+              onclick="adcoperacao(2)"
+              class="btn btn-warning lead botoes"
+            >
+              *
+            </button>
+          </div>
+
+          <div class="col-3">
+            <button
+              type="button"
+              id="numero"
+              onclick="adcnum(3)"
+              class="btn btn-secondary lead botoes"
+            >
+              3
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="numero"
+              onclick="adcnum(2)"
+              class="btn btn-secondary lead botoes"
+            >
+              2
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="numero"
+              onclick="adcnum(1)"
+              class="btn btn-secondary lead botoes"
+            >
+              1
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="operacao"
+              onclick="adcoperacao(3)"
+              class="btn btn-warning lead botoes"
+            >
+              -
+            </button>
+          </div>
+
+          <div class="col-3">
+            <button
+              type="button"
+              id="limpar"
+              onclick="limpartela()"
+              class="btn btn-warning lead botoes"
+            >
+              C
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="numero"
+              onclick="adcnum(0)"
+              class="btn btn-secondary lead botoes"
+            >
+              0
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="operacao"
+              onclick="adcnum('.')"
+              class="btn btn-warning lead botoes"
+            >
+              .
+            </button>
+          </div>
+          <div class="col-3">
+            <button
+              type="button"
+              id="operacao"
+              onclick="adcoperacao(4)"
+              class="btn btn-warning lead botoes"
+            >
+              +
+            </button>
+          </div>
+          <div class="col-12">
+            <button
+              type="button"
+              id="operacao"
+              onclick="igual()"
+              class="btn btn-warning lead igual"
+            >
+              =
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>

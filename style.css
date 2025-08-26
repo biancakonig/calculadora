@@ -1,0 +1,30 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+header {
+  background-color: goldenrod;
+  text-align: center;
+}
+.tamanho {
+  width: 400px;
+  background-color: lightgray;
+  border-radius: 15px;
+  height: 29vh;
+  margin: 250px;
+}
+#visor {
+  width: 375px;
+  margin: 5px;
+}
+.botoes {
+  width: 75px;
+  margin: 5px;
+}
+.igual {
+  width: 375px;
+  margin: 5px;
+}
+body {
+  background-color: lightgoldenrodyellow;
+}
